@@ -1,8 +1,12 @@
 {
   "timezone": "Asia/Seoul",
-  "updatedAt": "2026-12-30T06:03:03.884Z",
+  "updatedAt": "2026-12-31T06:03:17.467Z",
   "lifetimePageviews": 87,
   "days": {
+    "2026-12-30": {
+      "visitors": 0,
+      "pageviews": 0
+    },
     "2026-12-29": {
       "visitors": 0,
       "pageviews": 0
